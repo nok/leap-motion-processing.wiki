@@ -1,5 +1,8 @@
-### v2.2.3.1
+2015.04.06 - v2.2.4.1
+- Added support for SDK 2.2.4+26750
+	- Updated libraries
 
+2015.01.05 - [v2.2.3.1](nok/leap-motion-processing/releases/tag/v2.2.3.1)
 - Added support for SDK 2.2.3+25971
 	- Updated libraries
 
