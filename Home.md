@@ -1,5 +1,0 @@
-Wiki
-
-***
-
-[Changelog](Changelog)
