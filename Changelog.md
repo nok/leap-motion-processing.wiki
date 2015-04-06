@@ -1,1 +1,1 @@
-You can find the changes in [release](https://github.com/nok/leap-motion-processing/releases) section.
+You can find the changes in the [release](https://github.com/nok/leap-motion-processing/releases) section.
