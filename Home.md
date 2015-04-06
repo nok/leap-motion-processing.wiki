@@ -2,4 +2,4 @@ Wiki
 
 ***
 
-Changelog
+[Changelog](changelog)
